@@ -1,0 +1,14 @@
+{
+  "name": "gcommit-tool",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "gcommit": "./index.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "chalk": "^5.6.2",
+    "inquirer": "^13.4.1"
+  }
+}
